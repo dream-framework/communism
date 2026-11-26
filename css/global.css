@@ -22,6 +22,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 blockquote{border-left:3px solid var(--accent);padding:6px 12px;margin:8px 0;color:var(--fg);background:rgba(142,197,232,.06)}
 .notice{background:rgba(245,158,11,.08);border:1px dashed var(--accent2);padding:10px 14px;border-radius:10px;margin:8px 0}
 .math{font-family:ui-serif,Georgia,Cambria,Times New Roman,serif;font-size:15px}
+.math-block{display:block;background:rgba(142,197,232,.06);border:1px dashed var(--accent);padding:14px 18px;border-radius:10px;margin:12px 0;font-family:ui-serif,Georgia,Cambria,Times New Roman,serif;font-size:16px;color:var(--fg);overflow-x:auto;overflow-y:hidden;text-align:center}
 .footer{color:var(--muted);border-top:1px solid var(--border);padding:12px 0}.pill{display:inline-block;border:1px solid var(--border);padding:4px 10px;border-radius:999px;font-size:12px}
 .btn{display:inline-block;padding:10px 14px;border-radius:999px;border:1px solid var(--border);color:var(--fg);background:transparent;cursor:pointer;transition:all .15s ease}.btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.3)}.btn.primary{background:linear-gradient(90deg,#8ec5e8,#7dd3a8);color:#1e293b;font-weight:800}
 .form-select,.form-control,.form-range{width:100%;background:var(--bg2);color:var(--fg);border:1px solid var(--border);border-radius:10px;padding:8px 10px}

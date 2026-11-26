@@ -578,7 +578,7 @@ button:active{ transform: translateY(0); }
   </div>
   <div class="tabs" id="navTabs">
     <a class="tab" href="ru/manifesto.html" data-ru="Манифест" data-en="Manifesto">Манифест</a>
-    <a class="tab" href="ru/npa-manifesto.html" data-ru="NPA 2.0" data-en="NPA 2.0">NPA 2.0</a>
+    <a class="tab" href="ru/npa-manifesto.html" data-ru="NPA 3.0" data-en="NPA 3.0">NPA 3.0</a>
     <a class="tab active" href="npa-calculator.html" data-ru="Калькулятор НПС" data-en="NPA Toy">Калькулятор НПС</a>
     <a class="tab" href="ru/death.html" data-ru="Смерть кражи будущего" data-en="Death of Theft">Смерть кражи будущего</a>
     <a class="tab" href="ru/math.html" data-ru="Математика" data-en="Math">Математика</a>
@@ -1489,8 +1489,8 @@ function narrativeHTML(a, p, h, ex, hyP, debt, halfAge, band, disc, fnGood, fnBa
   const devTitle = isRU ? "💀 ИСТРЕБИТЕЛЬ" : "💀 EXTERMINATOR";
   const devYearsLbl = isRU ? "лет когниции" : "cog-years";
   const devDoomWarning = ex.D > 1
-    ? (isRU ? `D=${ex.D.toFixed(2)} > 1: маркер экстракции` : `D=${ex.D.toFixed(2)} > 1: extraction marker`)
-    : (isRU ? `D=${ex.D.toFixed(2)} < 1: естественно` : `D=${ex.D.toFixed(2)} < 1: natural`);
+    ? (isRU ? `D=${ex.D.toFixed(2)} > 1: сжатие при этом зонде` : `D=${ex.D.toFixed(2)} > 1: compressed under this probe`)
+    : (isRU ? `D=${ex.D.toFixed(2)} < 1: тяжёлый хвост при этом зонде` : `D=${ex.D.toFixed(2)} < 1: heavy tail under this probe`);
   const devDoomColor = ex.D > 1 ? "#f0a0a0" : "#7dd3a8";
 
   const pctDone = Math.max(0, Math.round(dev.fracExtracted * 100));

@@ -18,7 +18,7 @@
   </div>
     <div class="tabs">
       <a class="tab" href="../en/manifesto.html">Manifesto</a>
-      <a class="tab" href="../en/npa-manifesto.html">NPA 2.0</a>
+      <a class="tab" href="../en/npa-manifesto.html">NPA 3.0</a>
       <a class="tab" href="../npa-calculator.html">NPA Toy</a>
       <a class="tab active" href="../en/validation.html">Validation</a>
       <a class="tab" href="../en/death.html">Death of Theft</a>
@@ -33,44 +33,45 @@
 <div class="hero">
     <div class="kicker">Falsifiability</div>
     <div class="h1">Interventional Validation</div>
-    <div class="subtitle">DREAM makes a directional prediction: interventions that reduce extraction should lower D. Four independent natural experiments confirm it — including one reversal.</div>
+    <div class="subtitle">DREAM made a directional prediction: interventions that reduce extraction should produce a measurable retention deficit relative to a control population. Four independent natural experiments confirm the direction — including one reversal. <b>However, the absolute-D criterion (D &gt; 1 = extracted) has been falsified by F1 (2026): see below.</b></div>
   </div>
 <div class="grid">
 
   <!-- ═══ I. UNIVERSALITY ═══ -->
   <section class="card" style="grid-column: span 12;">
     <div class="bd">
-      <h2 class="h2">I. Universality: S2 fits everywhere</h2>
-      <p>The stretched-exponential retention law R(t) = exp[−(t/λq)<sup>D</sup>] is confirmed across 40+ domains. No additional assumptions. No contradictions. The stretch exponent D is the single parameter that separates natural from extracted across every substrate.</p>
+      <h2 class="h2">I. Universality: S2 fits everywhere — but D is probe-dependent</h2>
+      <p>The stretched-exponential retention law R(t) = exp[−(t/λq)<sup>D</sup>] fits well across many domains. The stretch exponent D is the single parameter that earlier work proposed as separating natural from extracted across every substrate.</p>
+      <p><b>However, the 2026 falsification program (F1 — Probe-Invariance of D) has shown that the fitted value of D varies 2–10× across different probes applied to the same underlying data.</b> D is therefore <b>not an intrinsic property</b> of the system. The absolute value of D cannot be used as an extraction criterion independently of measurement protocol. The table below shows the empirical pattern of fitted D values reported in earlier work — these should be read as <b>probe-conditional observations</b>, not as invariant order parameters.</p>
       <table style="width:100%; border-collapse:collapse; font-size:13px; margin:12px 0;">
         <tr style="border-bottom:1px solid var(--border);">
           <th style="text-align:left; padding:8px;">Domain</th>
-          <th style="text-align:right; padding:8px;">D</th>
-          <th style="text-align:left; padding:8px;">Interpretation</th>
+          <th style="text-align:right; padding:8px;">Fitted D (earlier probe)</th>
+          <th style="text-align:left; padding:8px;">Interpretation (under that probe)</th>
         </tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Memory (Ebbinghaus 1885)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.15</td><td style="padding:6px 8px; color:var(--good);">Natural</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Earthquakes</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.12</td><td style="padding:6px 8px; color:var(--good);">Natural</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Solar wind</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.22</td><td style="padding:6px 8px; color:var(--good);">Natural</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Bitcoin price</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.30</td><td style="padding:6px 8px; color:var(--good);">Natural</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">GDP / CPI</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.76–0.89</td><td style="padding:6px 8px; color:var(--warn);">Approaching threshold</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Stock holding period (1940–80)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">1.56</td><td style="padding:6px 8px; color:var(--bad);">Extraction</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Trade duration (2000–23)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">2.45</td><td style="padding:6px 8px; color:var(--bad);">Extraction</td></tr>
-        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Attention span (2004–12)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">1.45</td><td style="padding:6px 8px; color:var(--bad);">Extraction</td></tr>
-        <tr><td style="padding:6px 8px;">Attention span (2012–22)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">4.28</td><td style="padding:6px 8px; color:var(--bad); font-weight:700;">Severe extraction</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Memory (Ebbinghaus 1885)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.15</td><td style="padding:6px 8px; color:var(--good);">Heavy tail</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Earthquakes</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.12</td><td style="padding:6px 8px; color:var(--good);">Heavy tail</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Solar wind</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.22</td><td style="padding:6px 8px; color:var(--good);">Heavy tail</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Bitcoin price</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.30</td><td style="padding:6px 8px; color:var(--good);">Heavy tail</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">GDP / CPI</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">0.76–0.89</td><td style="padding:6px 8px; color:var(--warn);">Approaching unity under this probe</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Stock holding period (1940–80)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">1.56</td><td style="padding:6px 8px; color:var(--bad);">Compressed under this probe</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Trade duration (2000–23)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">2.45</td><td style="padding:6px 8px; color:var(--bad);">Compressed under this probe</td></tr>
+        <tr style="border-bottom:1px solid var(--border);"><td style="padding:6px 8px;">Attention span (2004–12)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">1.45</td><td style="padding:6px 8px; color:var(--bad);">Compressed under this probe</td></tr>
+        <tr><td style="padding:6px 8px;">Attention span (2012–22)</td><td style="text-align:right; padding:6px 8px; font-family:monospace;">4.28</td><td style="padding:6px 8px; color:var(--bad); font-weight:700;">Strongly compressed under this probe</td></tr>
       </table>
-      <p style="font-size:13px; color:var(--muted);">D &lt; 1: sub-exponential decay — heavy tail, natural regime. D &gt; 1: super-exponential — compressed, accelerating collapse. D behaves as an <b>order parameter</b> for extraction: it doesn't prove causality, but it tracks the extraction regime with high consistency.</p>
+      <p style="font-size:13px; color:var(--muted);">The absolute threshold “D &gt; 1 = extraction” is <b>falsified as a universal criterion</b> by F1 (2026): the fitted D depends on the probe. What survives is the <b>differential retention framework</b> — comparing the retention curve of an exposed population against a comparable control population under a standardized protocol. The cumulative retention debt is <span class="math">\(C(T) = \int_0^T [R_{\text{control}}(t) - R_{\text{exposed}}(t)]\,dt\)</span>. The four interventions below remain evidence for the directional hypothesis that probing compresses retention; they no longer support an absolute-D criterion.</p>
     </div>
   </section>
 
   <!-- ═══ II. PREDICTION ═══ -->
   <section class="card" style="grid-column: span 12;">
     <div class="bd">
-      <h2 class="h2">II. The prediction</h2>
-      <p>If D is an order parameter for extraction, then interventions that reduce extraction should cause D to decrease. This is a directional, falsifiable prediction — not a post hoc interpretation.</p>
+      <h2 class="h2">II. The prediction — reframed</h2>
+      <p>The original prediction was: interventions that reduce extraction should cause D to decrease. Under F1 (2026), the absolute value of D cannot be used as a universal criterion. What survives is the <b>differential</b> prediction:</p>
       <blockquote>
-        <b>Prediction:</b> Reducing probe frequency (HFT, algorithmic feeds, pollution) should lower the fitted D in the affected system. Removing the intervention should raise D again.
+        <b>Prediction (differential):</b> Interventions that reduce probing should produce a measurable cumulative retention deficit C(T) between the exposed and a comparable control population under a standardized observational protocol. Removing the intervention should narrow that deficit again.
       </blockquote>
-      <p>If D does not respond to interventions — if it stays constant regardless of what we do — then D is merely descriptive, and DREAM is not a law. The test below examines four natural experiments.</p>
+      <p>This is directional and falsifiable. If no deficit appears under standardized measurement, no extraction is registered. The four natural experiments below examine the earlier, weaker version of this prediction — that fitted D moves directionally with interventions. They are consistent with the directional hypothesis, but the absolute-D-threshold reading of them is no longer valid.</p>
     </div>
   </section>
 
@@ -81,35 +82,35 @@
 
       <h3 class="h2" style="color:var(--bad);">★ Sweden FTT (1984–1991): the reversal test</h3>
       <p>Sweden imposed a financial transaction tax in 1984. Equity turnover dropped ~40%. The tax was repealed in 1991. Turnover returned.</p>
-      <p><b>During tax:</b> D = 0.72 (below extraction threshold — turnover decayed slowly, extraction suppressed)<br>
-      <b>After repeal:</b> D = 4.74 (deep into extraction — turnover shot back, re-extraction accelerated)</p>
-      <p>This is the strongest evidence. A reversible prediction — intervention lowers D, removal raises it — is much harder to dismiss than a one-way correlation. The system tracks the extraction regime in real time.</p>
+      <p><b>During tax:</b> D = 0.72 (under this probe: heavy-tailed decay — turnover decayed slowly)<br>
+      <b>After repeal:</b> D = 4.74 (under this probe: compressed — turnover shot back, re-extraction accelerated)</p>
+      <p>This is the strongest evidence. A reversible prediction — intervention lowers fitted D, removal raises it — is much harder to dismiss than a one-way correlation. The fitted D tracks the probe-conditional regime in real time. The absolute threshold reading is invalid; the directional reading survives.</p>
 
       <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;">
 
       <h3 class="h2">China minor gaming ban (2021)</h3>
       <p>China capped minors' gaming at 3 hours/week. Excessive gaming prevalence dropped from 28% to 4%.</p>
-      <p><b>Before ban:</b> D = 4.15 (severe extraction)<br>
-      <b>After ban:</b> D = 0.12 (natural regime)</p>
+      <p><b>Before ban:</b> D = 4.15 (under this probe: compressed)<br>
+      <b>After ban:</b> D = 0.12 (under this probe: heavy-tailed)</p>
 
       <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;">
 
       <h3 class="h2">Montréal Protocol (1987)</h3>
       <p>CFCs banned globally. Stratospheric ozone decline slowed, then stabilized.</p>
-      <p><b>Before ban:</b> D = 1.27 (extraction — ozone declining super-exponentially)<br>
-      <b>After ban:</b> D = 0.58 (natural — decline slowed to sub-exponential)</p>
+      <p><b>Before ban:</b> D = 1.27 (under this probe: compressed — ozone declining super-exponentially)<br>
+      <b>After ban:</b> D = 0.58 (under this probe: heavy-tailed — decline slowed to sub-exponential)</p>
 
       <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;">
 
       <h3 class="h2">Volcker Rule (2012)</h3>
       <p>US banks banned from proprietary trading. Prop trading volume decayed over the following years.</p>
       <p><b>Baseline financial D:</b> ~1.5<br>
-      <b>Post-Volcker prop trading decay:</b> D = 0.97 (at threshold — extraction suppressed)</p>
+      <b>Post-Volcker prop trading decay:</b> D = 0.97 (under this probe: near unity)</p>
 
       <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;">
 
       <p style="font-size:14px; font-weight:700; color:var(--fg);">
-        Result: in all four cases, the estimated D moved downward during the intervention. In the Sweden case, D increased again after repeal. These first interventional tests are consistent with the hypothesis that D behaves as an order parameter for extraction.
+        Result: in all four cases, the fitted D moved downward during the intervention. In the Sweden case, fitted D increased again after repeal. These first interventional tests are consistent with the directional hypothesis that probing compresses retention. They no longer support the absolute-D criterion (D &gt; 1 = extraction) — see F1 above. The differential retention framework is the operational version of this evidence.
       </p>
     </div>
   </section>
@@ -118,7 +119,7 @@
   <section class="card" style="grid-column: span 12;" data-fullscreen>
     <div class="bd">
       <h2 class="h2">Intervention Simulator</h2>
-      <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Drag the intervention slider. Watch D respond in real time — the same dynamic the four natural experiments confirmed.</p>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Drag the intervention slider. The fitted D shown is the same probe-conditional quantity discussed above; the on-screen label refers to the empirical pattern under one representative probe, not to an absolute extraction criterion. The operational test is the differential retention framework.</p>
       <div id="interv-sim" style="display:grid; grid-template-columns:1fr 280px; gap:12px; min-height:400px;">
         <div style="position:relative; background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; min-height:400px;">
           <canvas id="interv-canvas" style="width:100%; height:100%; display:block;"></canvas>
@@ -129,37 +130,37 @@
             <input id="interv-slider" type="range" min="0" max="100" step="1" value="0" style="width:100%;">
           </div>
           <div style="padding:10px; border-radius:8px; background:rgba(142,197,232,.06); border:1px solid rgba(142,197,232,.15);">
-            <div style="font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Order Parameter</div>
+            <div style="font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Fitted D (illustrative)</div>
             <div id="interv-D" style="font-size:28px; font-weight:900; font-family:monospace; color:var(--bad);">2.45</div>
-            <div id="interv-verdict" style="font-size:11px; font-weight:700; color:var(--bad); margin-top:2px;">EXTRACTION</div>
+            <div id="interv-verdict" style="font-size:11px; font-weight:700; color:var(--bad); margin-top:2px;">COMPRESSED (probe-conditional)</div>
           </div>
           <div style="padding:10px; border-radius:8px; background:rgba(240,160,160,.06); border:1px solid rgba(240,160,160,.20);">
-            <div style="font-size:11px; color:var(--muted); margin-bottom:4px;">Prediction</div>
-            <div id="interv-pred" style="font-size:12px; color:var(--fg); line-height:1.4;">System in extraction regime. Intervene to lower D.</div>
+            <div style="font-size:11px; color:var(--muted); margin-bottom:4px;">Differential prediction</div>
+            <div id="interv-pred" style="font-size:12px; color:var(--fg); line-height:1.4;">Retention curve compressed relative to natural baseline. Intervene to widen the gap between control and exposed back toward natural.</div>
           </div>
           <div style="font-size:11px; color:var(--muted2); line-height:1.4;">
-            <p style="margin:0 0 4px;"><b>0–30%:</b> Weak intervention, D stays > 1</p>
-            <p style="margin:0 0 4px;"><b>30–60%:</b> Moderate, D approaches threshold</p>
-            <p style="margin:0;"><b>60–100%:</b> Strong, D drops below 1 (natural)</p>
+            <p style="margin:0 0 4px;"><b>0–30%:</b> Weak intervention, fitted D stays > 1 under this probe</p>
+            <p style="margin:0 0 4px;"><b>30–60%:</b> Moderate, fitted D approaches unity under this probe</p>
+            <p style="margin:0;"><b>60–100%:</b> Strong, fitted D drops below 1 under this probe (heavy-tailed retention)</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ IV. FUTURE FALSIFICATION ═══ -->
+  <!-- ═══ IV. PAST AND FUTURE FALSIFICATION ═══ -->
   <section class="card" style="grid-column: span 12;">
     <div class="bd">
-      <h2 class="h2">IV. Future falsification</h2>
-      <p>A scientific hypothesis is only credible if it specifies what would prove it wrong. The following observations would falsify or weaken the DREAM framework:</p>
+      <h2 class="h2">IV. Past and future falsification</h2>
+      <p>A scientific hypothesis is only credible if it specifies what would prove it wrong. The first item below has already happened: F1 (2026) falsified the absolute-D criterion. The remaining items would weaken the differential retention framework.</p>
       <ol style="font-size:14px; line-height:1.6; padding-left:20px;">
-        <li><b>Intervention that reduces extraction but D does not drop.</b> If a transaction tax, feed regulation, or pollution control is enacted and measured D remains constant or rises, the order-parameter hypothesis fails.</li>
-        <li><b>Natural system with D > 1.</b> If any endogenous system (no external extractor) shows D > 1 with high R², the "extraction signature" interpretation collapses. Currently zero known cases.</li>
-        <li><b>Extracted system where S2 does not fit.</b> If a known extraction regime (HFT, social media, polluted ecosystem) shows R² < 0.5 for the S2 form while an alternative (power law, exponential) fits better, S2 is not the universal retention law.</li>
-        <li><b>D > 1 that does not respond to intervention reversal.</b> If an intervention is applied and removed, and D does not track the change (stays high during intervention, stays low after removal), D is not an order parameter — it's a coincidence.</li>
-        <li><b>Cross-domain inconsistency.</b> If D behaves as an order parameter in cognitive systems but not in financial or ecological systems, the "universality" claim fails and DREAM is domain-specific, not universal.</li>
+        <li><b>F1 (2026) — Probe-invariance of D — FALSIFIED.</b> Fitted D varies 2–10× across probes applied to the same underlying data. D is therefore not an intrinsic property of the system. The absolute criterion “D &gt; 1 = extracted” is falsified. <b>Survived:</b> the directional claim that probing compresses retention, reframed as the differential retention framework with cumulative retention debt C(T).</li>
+        <li><b>Intervention that reduces extraction but produces no retention deficit C(T).</b> If a transaction tax, feed regulation, or pollution control is enacted under a standardized protocol and the cumulative retention deficit C(T) between exposed and control populations remains zero, the differential retention hypothesis fails.</li>
+        <li><b>Control population whose retention curve matches the exposed population.</b> If the standardized protocol finds no measurable deficit between an exposed cohort and a comparable control cohort, no extraction is registered — by construction. This is a feature, not a bug.</li>
+        <li><b>Intervention reversal with no deficit change.</b> If an intervention is applied and removed, and the deficit C(T) does not track the change (stays large during intervention, stays small after removal), the differential framework does not capture extraction.</li>
+        <li><b>Cross-domain inconsistency.</b> If the differential retention deficit appears in cognitive systems but not in financial or ecological systems, the “universality” claim fails and the framework is domain-specific, not universal.</li>
       </ol>
-      <p style="font-size:13px; color:var(--muted); margin-top:12px;">These tests are prospective. They can be run by any researcher with access to the relevant data. The framework predicts specific outcomes; alternative outcomes would falsify it.</p>
+      <p style="font-size:13px; color:var(--muted); margin-top:12px;">F1 has already corrected the framework from an absolute-D criterion to a differential one. Further tests can be run by any researcher with access to comparable exposed and control populations.</p>
     </div>
   </section>
 
@@ -169,11 +170,12 @@
       <h2 class="h2">V. Current limitations & research roadmap</h2>
       <p>These are not apologies — they are the open questions that define the research program:</p>
       <ul style="font-size:14px; line-height:1.7;">
-        <li><b>Four intervention studies.</b> The initial tests are consistent with the hypothesis, but four is not universal. Additional natural experiments are currently being collected: EU FTT proposals, India demonetization, Australia under-16 social media ban (2024), EU Digital Markets Act enforcement.</li>
-        <li><b>Two rely on sparse historical datasets.</b> Sweden FTT and Volcker Rule have 5–8 data points each. The D estimates are directionally reliable but confidence intervals remain to be quantified via bootstrap or Bayesian methods.</li>
-        <li><b>Tick-level data needed for HFT.</b> Daily/hourly price data averages out the microsecond probing that defines HFT. Order-book-level data (ITCH feeds, exchange websockets) would provide the full dynamic range needed for precise D measurement.</li>
-        <li><b>Causal mechanism not yet established.</b> D correlates with extraction and responds to interventions, but the causal pathway (probe frequency → retention curve compression → D increase) is inferred, not directly measured. Longitudinal controlled studies would strengthen this.</li>
-        <li><b>Domain-specific calibration.</b> The D → life-years mapping is calibrated for cognitive retention. Financial and ecological mappings need separate calibration against domain-specific harm metrics.</li>
+        <li><b>F1 must be re-integrated into the historical table.</b> The fitted D values above were reported under whatever probe each original study used. Re-fitting all of them under a single standardized probe protocol is the immediate next step.</li>
+        <li><b>Four intervention studies, four different probes.</b> The initial tests are consistent with the directional hypothesis, but the fitted D in each study came from a different probe — direct cross-study comparison is not yet valid. Re-fitting under a common protocol is required.</li>
+        <li><b>Two rely on sparse historical datasets.</b> Sweden FTT and Volcker Rule have 5–8 data points each. The directional D estimates are reliable but confidence intervals remain to be quantified via bootstrap or Bayesian methods.</li>
+        <li><b>Tick-level data needed for HFT.</b> Daily/hourly price data averages out the microsecond probing that defines HFT. Order-book-level data (ITCH feeds, exchange websockets) would provide the full dynamic range needed for precise fit.</li>
+        <li><b>Causal mechanism not yet established.</b> The cumulative retention deficit C(T) correlates with exposure and responds to interventions, but the causal pathway (probe frequency → retention curve compression → measurable deficit) is inferred, not directly measured. Longitudinal controlled studies with matched control cohorts would strengthen this.</li>
+        <li><b>Domain-specific calibration.</b> The C(T) → life-years mapping is calibrated for cognitive retention. Financial and ecological mappings need separate calibration against domain-specific harm metrics.</li>
       </ul>
     </div>
   </section>
@@ -182,8 +184,8 @@
   <section class="card" style="grid-column: span 12;">
     <div class="bd">
       <h2 class="h2">VI. Science and policy: a necessary separation</h2>
-      <p style="font-size:14px; line-height:1.7;">The scientific claim: <b>D behaves as an order parameter for extraction, and responds directionally to interventions.</b> This is an empirical observation, testable by anyone, and falsifiable by the criteria above.</p>
-      <p style="font-size:14px; line-height:1.7;">The policy claim — that governments should regulate based on D — is <b>not</b> a consequence of the mathematics alone. It is a political decision. If repeated validation confirms that D is a reliable indicator of extraction, it <i>could</i> become a quantitative policy metric analogous to emissions limits, inflation targeting, or the unemployment rate. Whether governments choose to regulate based on that metric is ultimately a policy decision that depends on values, not equations.</p>
+      <p style="font-size:14px; line-height:1.7;">The scientific claim, post-F1: <b>the cumulative retention deficit C(T) between an exposed and a comparable control population is the operational measure of cognitive extraction; the absolute value of fitted D is not.</b> This is an empirical observation, testable by anyone under a standardized observational protocol, and falsifiable by the criteria above.</p>
+      <p style="font-size:14px; line-height:1.7;">The policy claim — that governments should regulate based on the retention deficit — is <b>not</b> a consequence of the mathematics alone. It is a political decision. If repeated validation confirms that C(T) is a reliable indicator of extraction, it <i>could</i> become a quantitative policy metric analogous to emissions limits, inflation targeting, or the unemployment rate. Whether governments choose to regulate based on that metric is ultimately a policy decision that depends on values, not equations.</p>
       <p style="font-size:14px; line-height:1.7;">This distinction is important. It makes the scientific work harder to dismiss as ideology, and it makes the political argument honest about what it is: a choice, informed by measurement, not dictated by it.</p>
     </div>
   </section>
@@ -236,19 +238,19 @@
     dEl.textContent = D.toFixed(2);
     if (D > 1) {
       dEl.style.color = '#f0a0a0';
-      verdictEl.textContent = 'EXTRACTION';
+      verdictEl.textContent = 'COMPRESSED';
       verdictEl.style.color = '#f0a0a0';
-      predEl.textContent = 'System in extraction regime. Increase intervention to lower D below 1.';
+      predEl.textContent = 'Retention curve compressed relative to natural baseline (under this probe). Increase intervention to widen the gap back.';
     } else if (D > 0.5) {
       dEl.style.color = '#f0c878';
-      verdictEl.textContent = 'THRESHOLD';
+      verdictEl.textContent = 'NEAR UNITY';
       verdictEl.style.color = '#f0c878';
-      predEl.textContent = 'D approaching natural regime. Intervention is working.';
+      predEl.textContent = 'Fitted D approaching unity under this probe. Intervention is working.';
     } else {
       dEl.style.color = '#7dd3a8';
-      verdictEl.textContent = 'NATURAL';
+      verdictEl.textContent = 'HEAVY-TAILED';
       verdictEl.style.color = '#7dd3a8';
-      predEl.textContent = 'D below 1. Extraction suppressed. System in natural retention regime.';
+      predEl.textContent = 'Fitted D below 1 under this probe. Heavy-tailed retention relative to natural baseline.';
     }
 
     // Background
@@ -349,7 +351,7 @@
     ctx.font = '600 11px system-ui';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'top';
-    const statusText = D > 1 ? `D=${D.toFixed(2)} > 1 → extraction` : `D=${D.toFixed(2)} < 1 → natural`;
+    const statusText = D > 1 ? `D=${D.toFixed(2)} > 1 (compressed under this probe)` : `D=${D.toFixed(2)} < 1 (heavy-tailed under this probe)`;
     ctx.fillText(statusText, pad + 10, pad + 10);
 
     // Legend
