@@ -5,6 +5,8 @@
   <title>NPA Manifesto 3.0 — Differential Retention and Cognitive Debt · Tech Communism</title>
   <link rel="stylesheet" href="../css/global.css">
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+  <script defer src="../js/charts.js"></script>
 </head>
 <body data-lang="en">
   <nav class="nav">
@@ -77,8 +79,10 @@
 
   <section class="card" style="grid-column: span 12;">
     <div class="bd" style="text-align:center;">
-      <img src="../assets/npa_chart3_timeline_en.png" style="max-width:100%; border-radius:8px;" alt="Timeline">
-      <p style="color:var(--muted); font-size:12px; margin-top:4px;">From surplus value to cognitive extraction: 160 years of theory</p>
+      <div class="tc-chart-card" style="display:inline-block; width:100%;">
+        <div id="chart-timeline" class="tc-chart tl" role="img" aria-label="Three stages of exploitation timeline"></div>
+        <p class="tc-chart-caption">From surplus value to cognitive extraction: 160 years of theory.</p>
+      </div>
     </div>
   </section>
 
@@ -117,25 +121,35 @@
       <p>Define the <b>cumulative retention debt</b> as the area between the control and exposed retention curves over physical time:</p>
       <div class="math-block">$$C(T) \;=\; \int_0^T \big[\,R_{\text{control}}(t) \,-\, R_{\text{exposed}}(t)\,\big]\,dt$$</div>
       <p>Both populations can have different values of D and λ<sub>q</sub>. What matters is the <b>measurable difference in retained cognitive performance over physical time</b>, not whether either exponent crosses unity. The control population provides the empirical baseline that an absolute-D criterion could never supply. The deficit C(T) is observable, comparable across studies, and falsifiable: if no deficit appears under standardized measurement, no extraction is registered.</p>
+
+      <div class="tc-chart-card">
+        <div id="chart-retention-debt" class="tc-chart" role="img" aria-label="Differential retention deficit C(T) chart"></div>
+        <p class="tc-chart-caption">Differential retention deficit C(T). The shaded area between the control and exposed retention curves is the cognitive debt.</p>
+      </div>
     </div>
   </section>
 
   <section class="card" style="grid-column: span 12;">
     <div class="bd" style="text-align:center;">
-      <img src="../assets/npa_chart1_d_extraction_en.png" style="max-width:100%; border-radius:8px;" alt="Empirical D distribution across domains">
-      <p style="color:var(--muted); font-size:12px; margin-top:4px;">Illustrative empirical pattern of fitted D across domains. Per F1 (2026), absolute D values are probe-dependent; the absolute threshold D = 1 is not a universal extraction criterion. The differential retention framework replaces this chart as the operational test.</p>
+      <div class="tc-chart-card" style="display:inline-block; width:100%;">
+        <div id="chart-d-extraction" class="tc-chart" role="img" aria-label="Fitted D across domains bar chart"></div>
+        <p class="tc-chart-caption">Fitted D across domains (probe-conditional). The D=1 line is illustrative, not a universal threshold. Per F1 (2026), absolute D values are probe-dependent; the absolute threshold D = 1 is not a universal extraction criterion. The differential retention framework replaces this chart as the operational test.</p>
+      </div>
     </div>
   </section>
 
   <section class="card" style="grid-column: span 6;">
     <div class="bd">
       <h2 class="h2">V. D and Probing — Hypothesis, Not Established Fact</h2>
-      <p>Gloria Mark (UC Irvine) tracked attention span for 20 years. 2004: 2.5 min. 2016: 47 sec. Earlier analyses reported a fitted D rising with smartphone penetration. Under controlled measurement, the directional relation between probing intensity and fitted D is potentially valid, but it is not established: it requires re-validation under a standardized probe protocol (F1, 2026). Until that re-validation, treat the monotone-D-with-probing claim as a hypothesis, not as measured fact. The differential retention framework is the operational version of this hypothesis.</p>
+      <p>Gloria Mark (UC Irvine) tracked attention span for 20 years. 2004: 2.5 min. 2016: 47 sec. Initial analyses reported a fitted D rising with smartphone penetration. Under controlled measurement, the directional relation between probing intensity and fitted D is potentially valid, but it is not established: it requires re-validation under a standardized probe protocol (F1, 2026). Until that re-validation, treat the monotone-D-with-probing claim as a hypothesis, not as measured fact. The differential retention framework is the operational version of this hypothesis.</p>
     </div>
   </section>
   <section class="card" style="grid-column: span 6;">
     <div class="bd" style="text-align:center;">
-      <img src="../assets/npa_chart2_d_vs_penetration_en.png" style="max-width:100%; border-radius:8px;" alt="D vs penetration">
+      <div class="tc-chart-card" style="margin:0;">
+        <div id="chart-d-penetration" class="tc-chart" style="height:300px;" role="img" aria-label="Fitted D versus smartphone penetration line chart"></div>
+        <p class="tc-chart-caption">Directional hypothesis: fitted D increases with probe intensity. Requires re-validation under a standardized protocol.</p>
+      </div>
     </div>
   </section>
 
@@ -143,7 +157,7 @@
     <div class="bd">
       <h2 class="h2">VI. The Richest Exploit NPA Globally</h2>
       <p>The richest people on Earth built their fortunes on three stages: factories (Marx), financialization (Reaganomics), cognitive extraction (NPA). The tech billionaire's fortune is the capitalized stream of this debt. Not “created wealth.” Monetized deferred cognitive debt.</p>
-      <p>An earlier draft of this manifesto estimated 4 billion coherence-years of extracted debt for a platform with 2 billion users each losing 2 years of coherence. <b>These numerical estimates require recalibration under the differential retention framework. The concept of cognitive debt survives; the specific figures do not.</b> The magnitude of the global extraction remains an open empirical question that the differential protocol is designed to answer.</p>
+      <p>Numerical estimates of the global extraction (e.g., 4 billion coherence-years for a platform with 2 billion users each losing 2 years of coherence) require recalibration under the differential retention framework. <b>The concept of cognitive debt survives; the specific figures do not.</b> The magnitude of the global extraction remains an open empirical question that the differential protocol is designed to answer.</p>
       <p>Tech moguls send their own children to phone-free schools. They know what the machine does. They built the machine. They profit from the machine. And they protect their own children from it.</p>
     </div>
   </section>
@@ -158,13 +172,13 @@
   <section class="card" style="grid-column: span 12;">
     <div class="bd">
       <h2 class="h2">VIII. The Exterminator: Scale of the Catastrophe — Reframed</h2>
-      <p>An earlier draft of this manifesto computed the catastrophe in absolute terms: a fitted D rising to 4.28, a 62% penetration threshold, a 120-billion-lost-cognitive-life-years figure, an extraction → dementia → euthanasia chain presented as established. The F1 falsification of 2026 invalidates the absolute-D premise on which those calculations rested. <b>The concept of cognitive debt survives; the specific figures do not.</b></p>
+      <p>The catastrophe was initially computed in absolute terms: a fitted D rising to 4.28, a 62% penetration threshold, a 120-billion-lost-cognitive-life-years figure, an extraction → dementia → euthanasia chain presented as established. The F1 falsification of 2026 invalidates the absolute-D premise on which those calculations rested. <b>The concept of cognitive debt survives; the specific figures do not.</b></p>
 
       <h3 class="h2">Per-person damage — differential, not absolute</h3>
       <p>The per-person damage of extraction is no longer read off a fitted D value. It is read off the cumulative retention deficit C(T) between an exposed cohort and a comparable control cohort, measured under a standardized protocol. The shape of the damage — years where the subject can still function but cannot deep-focus, cannot consolidate long-form narrative, cannot hold complex counterfactuals; burnout; fragility; early flattening — is exactly what the integral of the retention gap measures. <b>The numerical estimates (15–25 lost cognitive life-years per person at D &gt; 4; 5–8 years at D ≈ 1.5) require recalibration under the differential retention framework and cannot be treated as established measurements.</b></p>
 
       <h3 class="h2">Population scale — differential, not threshold-based</h3>
-      <p>An earlier draft identified a global threshold of 62% smartphone penetration at which “D crosses 1” and projected populations above this line. Because D is probe-dependent, no such absolute threshold is operationally meaningful. What is meaningful is the differential: a population whose long-term retention curve falls below that of a comparable control population over the same observation window. The aggregate deficit is the integral of these per-population gaps. <b>The table below replaces the earlier absolute-D catastrophe projections with the differential retention framework.</b></p>
+      <p>The framework initially identified a global threshold of 62% smartphone penetration at which “D crosses 1” and projected populations above this line. Because D is probe-dependent, no such absolute threshold is operationally meaningful. What is meaningful is the differential: a population whose long-term retention curve falls below that of a comparable control population over the same observation window. The aggregate deficit is the integral of these per-population gaps. <b>The table below replaces the initial absolute-D catastrophe projections with the differential retention framework.</b></p>
 
       <div class="math-block">$$C_{\text{global}}(T) \;=\; \sum_{\text{cohorts}\,c} \int_0^T \big[\,R_{\text{control},c}(t) \,-\, R_{\text{exposed},c}(t)\,\big]\,dt$$</div>
 
@@ -199,7 +213,7 @@
       <p style="font-size:12px; color:var(--muted);">Numerical estimates require recalibration under the differential retention framework. The concept of cognitive debt survives; the specific figures do not. Population projections remain illustrative; the per-person deficit C(T) must be measured against a control cohort under a standardized observational protocol.</p>
 
       <h3 class="h2">Economic equivalent — illustrative</h3>
-      <p>An earlier draft translated the absolute-D figures into dollar amounts ($800 trillion to $2.4 quadrillion). Those dollar figures inherit the unsupported absolute-D premise. They cannot be carried forward as established. <b>The dollar magnitudes require recalibration under the differential retention framework. The concept of cognitive debt survives; the specific figures do not.</b> The intuition — that a retention debt on the cognitive substrate may be the same order of magnitude as climate damage, possibly larger, because it taxes the substrate that produces all other value — remains a hypothesis worth testing, not an established result.</p>
+      <p>The absolute-D figures were initially translated into dollar amounts ($800 trillion to $2.4 quadrillion). Those dollar figures inherit the unsupported absolute-D premise. They cannot be carried forward as established. <b>The dollar magnitudes require recalibration under the differential retention framework. The concept of cognitive debt survives; the specific figures do not.</b> The intuition — that a retention debt on the cognitive substrate may be the same order of magnitude as climate damage, possibly larger, because it taxes the substrate that produces all other value — remains a hypothesis worth testing, not an established result.</p>
 
       <h3 class="h2">Why this might be astronomical, not just large — hypothesis</h3>
       <p><b>1. Irreversibility.</b> If missed consolidation windows don't reopen, the deficit C(T) is permanent, not a loan. The evidence for this is biological (myelin, sleep-dependent consolidation) and is independent of the absolute-D claim — it survives F1.</p>
@@ -208,11 +222,11 @@
       <p><b>4. Substrate-level.</b> Unlike carbon (which taxes the atmosphere) or labor (which taxes the body), this taxes the cognitive substrate — the thing that does the science, the policy, the resistance. The extracted mind is less able to diagnose its own extraction. That is the doom loop.</p>
 
       <h3 class="h2">A planet of the sick — and euthanasia — hypothesis</h3>
-      <p>The chain <b>extraction → dementia → euthanasia</b> must be reframed as a <b>hypothesis</b>, not an established production chain. The earlier draft presented it as established arithmetic. Under the differential retention framework, it survives as a testable hypothesis: if the cumulative retention deficit C(T) over a cohort's lifetime is large and persistent, then exposed cohorts will display measurably earlier cognitive decline than control cohorts, and the policy environment that capital has already built (Canada's MAID — 13,102 deaths in 2022, up 31% year-over-year; expansion to mental illness, to poverty, to loneliness; Netherlands, Belgium, Oregon following) is positioned to liquidate that population as it becomes a burden rather than a resource.</p>
+      <p>The chain <b>extraction → dementia → euthanasia</b> must be reframed as a <b>hypothesis</b>, not an established production chain. This chain was initially presented as established arithmetic; under the differential retention framework it survives as a testable hypothesis: if the cumulative retention deficit C(T) over a cohort's lifetime is large and persistent, then exposed cohorts will display measurably earlier cognitive decline than control cohorts, and the policy environment that capital has already built (Canada's MAID — 13,102 deaths in 2022, up 31% year-over-year; expansion to mental illness, to poverty, to loneliness; Netherlands, Belgium, Oregon following) is positioned to liquidate that population as it becomes a burden rather than a resource.</p>
       <p>Extraction → dementia → euthanasia. Whether this is one production chain or three correlated phenomena is now an empirical question for the differential protocol. The political content survives: this is not end-of-life care — it is the end of accountability for a life that capital may have made unbearable, then declared unprofitable.</p>
 
       <blockquote style="border-left:3px solid var(--bad); margin:16px 0; padding:12px 16px; font-size:14px; font-weight:800;">
-        The cumulative retention deficit C(T) of the exposed human population is projected to be large. Whether it reaches the earlier draft's 120-billion-life-years figure is unknown — that figure required an absolute-D criterion that F1 has falsified. The concept of cognitive debt survives; the specific figures require recalibration under the standardized differential protocol.
+        The cumulative retention deficit C(T) of the exposed human population is projected to be large. Whether the deficit reaches 120 billion life-years is unknown — that figure required an absolute-D criterion that F1 has falsified. The concept of cognitive debt survives; the specific figures require recalibration under the standardized differential protocol.
       </blockquote>
     </div>
   </section>
@@ -257,5 +271,14 @@
     <div class="right"><span class="pill">© 2025 Tech Communism</span></div>
   </footer>
 <script src="../js/bot.js" defer></script>
+<script>
+  // Init ECharts-based charts (charts.js loaded via defer in <head>)
+  document.addEventListener('DOMContentLoaded', function () {
+    if (typeof initTimeline === 'function')            initTimeline('chart-timeline', 'en');
+    if (typeof initRetentionDebtChart === 'function')  initRetentionDebtChart('chart-retention-debt', 'en');
+    if (typeof initDExtractionChart === 'function')   initDExtractionChart('chart-d-extraction', 'en');
+    if (typeof initDPenetrationChart === 'function')  initDPenetrationChart('chart-d-penetration', 'en');
+  });
+</script>
 </body>
 </html>
